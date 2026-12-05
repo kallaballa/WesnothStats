@@ -1,0 +1,44 @@
+# Pipeline state (regenerate with `wstats`).  The *generated reports* are the
+# exception: they are the deliverable, so var/report/ is tracked.  Note git
+# cannot re-include a file under an excluded directory, hence `var/*` (not
+# `var/`) plus the explicit directory re-include below.
+var/*
+!var/report/
+var/report/*
+!var/report/*.html
+# Session/audit records under var/report are the written history of this work
+# too (doc.session targets them), so they are tracked alongside the reports.
+!var/report/*.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local environments
+dev/venv/
+.venv/
+venv/
+
+# AgenticOS session state
+.007/
+.agenticos/
+
+# Upstream sources, cloned read-only for reference (never tracked, never built)
+external/
+
+# Downloaded replay corpora + smoke output (regenerate via dev/ probes or `wstats download`)
+dev/replays/
+dev/ladder_replays/
+dev/ladder_replays18/
+dev/_smoke/
+
+# Afterlife probe corpora, downloaded add-ons, and probe store/report output
+# (bulk state, regenerate via dev/ probes or `wstats --afterlife`)
+dev/addons/
+dev/afterlife_rated_replays/
+dev/afterlife_run/
+dev/afterlife_store/
+dev/afterlife_report/

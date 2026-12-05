@@ -1,0 +1,196 @@
+1.18/2026/09/02	2p__Hornshark_Island_Turn_12_(10492).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/02	Ladder_All_Maps_Turn_1_(10489).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/03	2p__Sullas_Ruins_Turn_9_(11382).bz2	ladder_test_era	ranked, all imba maps for haldiel 5min timer	
+1.18/2026/09/03	Ladder_All_Maps_Turn_1_(11378).bz2	ladder_test_era	ranked, all imba maps for haldiel 5min timer	
+1.18/2026/09/05	2p__Silverhead_Crossing_Turn_13_(13132).bz2	ladder_test_era	Ladder	
+1.18/2026/09/05	Ladder_Competitive_Maps_Turn_1_(13130).bz2	ladder_test_era	Ladder	
+1.18/2026/09/06	2p__Den_of_Onis_Turn_8_(13968).bz2	ladder_era	Ladder	
+1.18/2026/09/06	Ladder_Classic_Maps_Turn_1_(13967).bz2	ladder_era	Ladder	
+1.18/2026/09/06	2p__Hamlets_Turn_13_(13386).bz2	ladder_era	Ladder	
+1.18/2026/09/06	Ladder_Competitive_Maps_Turn_1_(13385).bz2	ladder_era	Ladder	
+1.18/2026/09/06	2p__Silverhead_Crossing_Turn_1_(13384).bz2	ladder_era	Ladder	
+1.18/2026/09/06	Ladder_Competitive_Maps_Turn_1_(13382).bz2	ladder_era	Ladder	
+1.18/2026/09/06	Ranked_Classic_Maps_Turn_1_(13380).bz2	ranked_test_era	Ladder	
+1.18/2026/09/07	2p__Silverhead_Crossing_+__(ladder)_Turn_15_(14657).bz2	ladder_era	Antonio	
+1.18/2026/09/07	2p__Howling_Ghost_Badlands_Turn_7_(14556).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/07	Ladder_All_Maps_Turn_1_(14541).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/08	2p__Hellhole_Turn_13_(15561).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/08	Ladder_All_Maps_Turn_1_(15559).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/08	2p__Clearing_Gushes_Turn_7_(15536).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/08	Ladder_All_Maps_Turn_1_(15511).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/08	2p__Ruined_Passage_Turn_15_(15471).bz2	ladder_test_era	ranked	
+1.18/2026/09/08	Ladder_All_Maps_Turn_1_(15465).bz2	ladder_test_era	ranked	
+1.18/2026/09/08	2p__Arcanclave_Citadel_Turn_11_(15390).bz2	ladder_test_era	ranked	
+1.18/2026/09/08	2p__Arcanclave_Citadel_Turn_3_(15389).bz2	ladder_test_era	ranked	
+1.18/2026/09/08	2p__Arcanclave_Citadel_Turn_3_(15378).bz2	ladder_test_era	ranked	
+1.18/2026/09/08	Ladder_All_Maps_Turn_1_(15359).bz2	ladder_test_era	ranked	
+1.18/2026/09/09	Ladder_All_Maps_Turn_1_(16305).bz2	ladder_test_era	ranked 5 min timer for haldiel	
+1.18/2026/09/09	4p__Bath_of_Glory_Turn_3_(16283).bz2	ladder_era	winsun’s game	
+1.18/2026/09/09	2p__Ruined_Passage_Turn_9_(16243).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/09	Ladder_All_Maps_Turn_1_(16215).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/09	2p__Weldyn_Channel_Turn_20_(15948).bz2	ladder_test_era	ranked, 5 min timer for matto	
+1.18/2026/09/09	Ladder_All_Maps_Turn_1_(15947).bz2	ladder_test_era	ranked, 5 min timer for matto	
+1.18/2026/09/09	2p__Hamlets_Turn_10_(15911).bz2	ladder_test_era	ranked, 5 min timer for matto	
+1.18/2026/09/09	Ladder_All_Maps_Turn_1_(15908).bz2	ladder_test_era	ranked, 5 min timer for matto	
+1.18/2026/09/09	2p__Sullas_Ruins_Turn_12_(15754).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/09	Ladder_All_Maps_Turn_1_(15752).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/10	2p__Clearing_Gushes_Turn_11_(16307).bz2	ladder_test_era	ranked 5 min timer for haldiel	
+1.18/2026/09/11	2p__Weldyn_Channel_Turn_14_(17742).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/11	2p__Weldyn_Channel_Turn_3_(17718).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/11	Ladder_All_Maps_Turn_1_(17702).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/11	2p__Den_of_Onis_Turn_15_(17502).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/11	Ladder_All_Maps_Turn_1_(17500).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/11	2p__The_Freelands_Turn_15_(17379).bz2	ladder_test_era	Ladder	
+1.18/2026/09/11	Ladder_Competitive_Maps_Turn_1_(17378).bz2	ladder_test_era	Ladder	
+1.18/2026/09/12	2p__Fallenstar_Lake_Turn_12_(18381).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/12	Ladder_All_Maps_Turn_1_(18375).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/12	2p__Sullas_Ruins_Turn_12_(18303).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/12	2p__Sullas_Ruins_Turn_4_(18294).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/12	Ladder_All_Maps_Turn_1_(18290).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/12	2p__Caves_of_the_Basilisk_Turn_45_(18148).bz2	ladder_era	Ladder	
+1.18/2026/09/12	2p__Ruined_Passage_Turn_10_(18234).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/12	Ladder_All_Maps_Turn_1_(18203).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/12	Ladder_Classic_Maps_Turn_1_(18145).bz2	ladder_era	Ladder	
+1.18/2026/09/13	2p__The_Walls_of_Pyrennis_Turn_4_(19202).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/13	Ladder_All_Maps_Turn_1_(19187).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/13	2p__Ruphus_Isle_Turn_12_(19137).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/13	Ladder_All_Maps_Turn_1_(19136).bz2	ladder_test_era	ladder + ranked + timer	
+1.18/2026/09/14	2p__The_Walls_of_Pyrennis_Turn_10_(20264).bz2	ladder_test_era	Haldiel’s game	
+1.18/2026/09/14	Ladder_Competitive_Maps_Turn_1_(20260).bz2	ladder_test_era	Haldiel’s game	
+1.18/2026/09/16	2p__Sullas_Ruins_Turn_11_(21841).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/16	Ladder_All_Maps_Turn_1_(21837).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/16	2p__Howling_Ghost_Badlands_Turn_20_(21419).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/16	Ladder_All_Maps_Turn_1_(21413).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/18	2p__Caves_of_the_Basilisk_Turn_9_(23314).bz2	ladder_test_era	Haldiel’s game	
+1.18/2026/09/18	Ladder_Competitive_Maps_Turn_1_(23311).bz2	ladder_test_era	Haldiel’s game	
+1.18/2026/09/18	2p__Ruined_Passage_Turn_11_(23130).bz2	ladder_era	Chemo	
+1.18/2026/09/19	2p__Howling_Ghost_Badlands_Turn_9_(24155).bz2	ladder_era	SadgeOtter’s game	
+1.18/2026/09/19	2p__Den_of_Onis_+__(ladder)_Turn_11_(24126).bz2	ladder_era	SadgeOtter’s game	
+1.18/2026/09/21	2p__Thousand_Stings_Garrison_Turn_10_(26829).bz2	ladder_era	SadgeOtter’s game	
+1.18/2026/09/21	Ladder_Adventurous_Maps_Turn_1_(26827).bz2	ladder_era	SadgeOtter’s game	
+1.18/2026/09/22	2p__The_Walls_of_Pyrennis_Turn_11_(27904).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/22	Ladder_All_Maps_Turn_1_(27898).bz2	ladder_test_era	ranked, 5 min timer	
+1.18/2026/09/22	2p__Caves_of_the_Basilisk_Turn_18_(27735).bz2	ladder_test_era	Haldiel’s game	
+1.18/2026/09/23	2p__Howling_Ghost_Badlands_Turn_4_(28538).bz2	ladder_era	matto’s game	
+1.18/2026/09/23	Ladder_All_Maps_Turn_1_(28537).bz2	ladder_era	matto’s game	
+1.18/2026/09/24	2p__Thousand_Stings_Garrison_Turn_8_(29201).bz2	ladder_test_era	Admiral_SAP’s game	
+1.18/2026/09/24	Ladder_Adventurous_Maps_Turn_1_(29200).bz2	ladder_test_era	Admiral_SAP’s game	
+1.18/2026/09/24	2p__Weldyn_Channel_Turn_2_(29190).bz2	ladder_test_era	Admiral_SAP’s game	
+1.18/2026/09/24	Ladder_All_Maps_Turn_1_(29189).bz2	ladder_test_era	Admiral_SAP’s game	
+1.18/2026/09/27	Ladder_All_Maps_Turn_1_(32400).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/09/27	2p__The_Freelands_Turn_15_(31945).bz2	ladder_test_era	Ladder	
+1.18/2026/09/27	Ladder_Competitive_Maps_Turn_1_(31944).bz2	ladder_test_era	Ladder	
+1.18/2026/09/27	2p__Caves_of_the_Basilisk_Turn_5_(31938).bz2	ladder_test_era	Ladder	
+1.18/2026/09/27	Ladder_Competitive_Maps_Turn_1_(31936).bz2	ladder_test_era	Ladder	
+1.18/2026/09/27	2p__Fallenstar_Lake_Turn_7_(31919).bz2	ladder_test_era	Ladder	
+1.18/2026/09/27	Ladder_Competitive_Maps_Turn_1_(31918).bz2	ladder_test_era	Ladder	
+1.18/2026/09/28	Ladder_All_Maps_Turn_1_(33221).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/09/28	2p__Sullas_Ruins_Turn_13_(32854).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/28	Ladder_All_Maps_Turn_1_(32809).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/28	2p__Swamp_of_Dread_Turn_21_(32401).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/09/29	Ladder_All_Maps_Turn_1_(33917).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/09/29	2p__The_Freelands_Turn_9_(33913).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/29	2p__The_Freelands_Turn_11_(33757).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/29	Ladder_All_Maps_Turn_1_(33730).bz2	ladder_era	Ranked and/or Ladder	
+1.18/2026/09/29	2p__Weldyn_Channel_Turn_27_(33222).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/09/30	2p__Hamlets_Turn_10_(34676).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/09/30	Ladder_All_Maps_Turn_1_(34675).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/09/30	2p__Howling_Ghost_Badlands_Turn_24_(34481).bz2	ladder_era	Ladder (Enc ~1200)	
+1.18/2026/09/30	2p__Howling_Ghost_Badlands_Turn_19_(34403).bz2	ladder_era	Ladder (Enc ~1200)	
+1.18/2026/09/30	Ladder_Competitive_Maps_Turn_1_(34402).bz2	ladder_era	Ladder (Enc ~1200)	
+1.18/2026/09/30	2p__Tombs_of_Kesorak_Turn_11_(34213).bz2	ladder_era	Ladder (Enc - 1293)	
+1.18/2026/09/30	2p__Tombs_of_Kesorak_Turn_6_(34192).bz2	ladder_era	Ladder (Enc - 1293)	
+1.18/2026/09/30	Ladder_Competitive_Maps_Turn_1_(34189).bz2	ladder_era	Ladder (Enc - 1293)	
+1.18/2026/09/30	2p__Caves_of_the_Basilisk_Turn_30_(33918).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/01	2p__Hamlets_Turn_43_(35257).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/01	2p__Hamlets_Turn_29_(35256).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/01	2p__Hamlets_Turn_29_(35231).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/01	2p__Elensefar_Courtyard_Turn_11_(35214).bz2	ladder_test_era	Admiral_SAP’s game	
+1.18/2026/10/01	Ladder_Adventurous_Maps_Turn_1_(35213).bz2	ladder_test_era	Admiral_SAP’s game	
+1.18/2026/10/01	2p__Hamlets_Turn_25_(34697).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/03	2p__Elensefar_Courtyard_Turn_10_(36183).bz2	ladder_era	Ladder with kow	
+1.18/2026/10/03	Ladder_Competitive_Maps_Turn_1_(36181).bz2	ladder_era	Ladder with kow	
+1.18/2026/10/04	2p__Swamp_of_Dread_Turn_3_(37562).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/04	Ladder_All_Maps_Turn_1_(37560).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/04	2p__Weldyn_Channel_Turn_6_(36990).bz2	ladder_test_era	shenlian886的游戏	
+1.18/2026/10/04	Ladder_Competitive_Maps_Turn_1_(36989).bz2	ladder_test_era	shenlian886的游戏	
+1.18/2026/10/04	2p__Sullas_Ruins_Turn_1_(36799).bz2	ladder_era	Zman_42’s game	
+1.18/2026/10/04	Ladder_Classic_Maps_Turn_1_(36798).bz2	ladder_era	Zman_42’s game	
+1.18/2026/10/04	2p__Weldyn_Channel_Turn_6_(36795).bz2	ladder_era	Zman_42’s game	
+1.18/2026/10/04	Ladder_Classic_Maps_Turn_1_(36794).bz2	ladder_era	Zman_42’s game	
+1.18/2026/10/05	2p__Swamp_of_Dread_Turn_22_(38128).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/05	2p__Caves_of_the_Basilisk_Turn_11_(37997).bz2	ladder_test_era	Ladder	
+1.18/2026/10/05	Ladder_Competitive_Maps_Turn_1_(37996).bz2	ladder_test_era	Ladder	
+1.18/2026/10/07	2p__Howling_Ghost_Badlands_Turn_17_(39234).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/07	Ladder_All_Maps_Turn_1_(39231).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/07	2p__Hamlets_Turn_14_(39224).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/07	2p__Hamlets_Turn_12_(39217).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/08	2p__Hamlets_Turn_14_(39949).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/08	2p__Hamlets_Turn_15_(39948).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/08	2p__Hamlets_Turn_15_(39891).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/08	2p__Ruphus_Isle_Turn_18_(39856).bz2	ladder_test_era	Admiral_SAP’s game	
+1.18/2026/10/08	Ladder_All_Maps_Turn_1_(39890).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/08	2p__Howling_Ghost_Badlands_Turn_21_(39857).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/08	Ladder_Adventurous_Maps_Turn_1_(39855).bz2	ladder_test_era	Admiral_SAP’s game	
+1.18/2026/10/08	2p__Howling_Ghost_Badlands_Turn_18_(39329).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/09	2p__Hamlets_Turn_31_(39950).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/14	Ladder_All_Maps_Turn_1_(43773).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/14	2p__The_Freelands_Turn_22_(43644).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/14	Ladder_All_Maps_Turn_1_(43627).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/15	Ladder_All_Maps_Turn_1_(44344).bz2	ladder_test_era	Ranked and Lader	
+1.18/2026/10/15	2p__Tombs_of_Kesorak_Turn_8_(44326).bz2	ladder_test_era	Ranked and Ladder	
+1.18/2026/10/15	Ladder_All_Maps_Turn_1_(44325).bz2	ladder_test_era	Ranked and Ladder	
+1.18/2026/10/15	2p__Swamp_of_Dread_Turn_1_(44320).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/15	Ladder_All_Maps_Turn_1_(44318).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/15	2p__Silverhead_Crossing_Turn_11_(43774).bz2	ladder_test_era	Ranked and/or Ladder	
+1.18/2026/10/16	2p__The_Freelands_Turn_15_(44345).bz2	ladder_test_era	Ranked and Lader	
+1.18/2026/10/26	2p__Silverhead_Crossing_Turn_12_(51138).bz2	ladder_test_era	casual game	
+1.18/2026/10/26	Ladder_Competitive_Maps_Turn_1_(51137).bz2	ladder_test_era	casual game	
+1.18/2026/10/26	Ladder_All_Maps_Turn_1_(51134).bz2	ladder_test_era	fun	
+1.18/2026/10/26	2p__The_Freelands_Turn_10_(51114).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/26	Ladder_Classic_Maps_Turn_1_(51113).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/26	2p__Weldyn_Channel_Turn_3_(51111).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/26	Ladder_Classic_Maps_Turn_1_(51105).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/26	4p__Isars_Cross_Turn_22_(51036).bz2	ladder_test_era	Игра claudio7	
+1.18/2026/10/27	Ladder_All_Maps_Turn_1_(52185).bz2	ladder_test_era	SkyEnd’s game	
+1.18/2026/10/28	2p__Hellhole_Turn_1_(52442).bz2	ladder_test_era	Игра claudio7	
+1.18/2026/10/28	Ladder_All_Maps_Turn_1_(52441).bz2	ladder_test_era	Игра claudio7	
+1.18/2026/10/28	2p__The_Walls_of_Pyrennis_Turn_11_(52429).bz2	ladder_test_era	Игра claudio7	
+1.18/2026/10/28	Ladder_All_Maps_Turn_1_(52428).bz2	ladder_test_era	Игра claudio7	
+1.18/2026/10/28	2p__Sablestone_Delta_Turn_3_(52424).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/28	Ladder_Classic_Maps_Turn_1_(52421).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/28	2p__Hamlets_Turn_14_(52390).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/28	Ladder_Classic_Maps_Turn_1_(52388).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/28	2p__The_Freelands_Turn_13_(52339).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/28	Ladder_Classic_Maps_Turn_1_(52338).bz2	ladder_test_era	ubw的游戏	
+1.18/2026/10/28	2p__Hamlets_Turn_15_(52192).bz2	ladder_test_era	SkyEnd’s game	
+1.18/2026/11/17	Afterlife_Turn_13_(66448).bz2	Ageless Era	Try to face the #1 ladder player :)	
+1.18/2026/11/19	2p__Hamlets_Turn_6_(67454).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/19	Ladder_All_Maps_Turn_1_(67453).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/21	2p__Sullas_Ruins_Turn_4_(68941).bz2	ladder_era	ladder or casual	
+1.18/2026/11/21	Ladder_All_Maps_Turn_1_(68938).bz2	ladder_era	ladder or casual	
+1.18/2026/11/25	2p__Tombs_of_Kesorak_Turn_11_(71636).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/25	Ladder_All_Maps_Turn_1_(71635).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/26	2p__Hellhole_Turn_13_(72230).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/26	2p__Hellhole_Turn_11_(72205).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/26	2p__Hellhole_Turn_2_(72197).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/26	Ladder_All_Maps_Turn_1_(72190).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/26	2p__Howling_Ghost_Badlands_Turn_14_(72011).bz2	ladder_test_era	Игра claudio7	
+1.18/2026/11/26	Ladder_All_Maps_Turn_1_(72010).bz2	ladder_test_era	Игра claudio7	
+1.18/2026/11/27	2p__Ruphus_Isle_Turn_14_(72516).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/27	Ladder_All_Maps_Turn_1_(72513).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/28	Ladder_All_Maps_Turn_1_(73592).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/28	2p__Caves_of_the_Basilisk_Turn_1_(73499).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/28	Ladder_All_Maps_Turn_1_(73497).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/28	2p__Weldyn_Channel_Turn_9_(73471).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/28	Ladder_All_Maps_Turn_1_(73463).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/29	2p__Swamp_of_Dread_Turn_5_(73594).bz2	ladder_era	Игра claudio7	
+1.18/2026/11/30	2p__Caves_of_the_Basilisk_Turn_18_(74605).bz2	ladder_era	ladder	
+1.18/2026/11/30	Ladder_All_Maps_Turn_1_(74604).bz2	ladder_era	ladder	
+1.18/2026/11/30	2p__Fallenstar_Lake_Turn_10_(74585).bz2	ladder_test_era	ladder	
+1.18/2026/11/30	Ladder_Classic_Maps_Turn_1_(74584).bz2	ladder_test_era	ladder	
+1.18/2026/12/01	2p__Sablestone_Delta_Turn_1_(75178).bz2	ladder_test_era	claudio7’s game	
+1.18/2026/12/01	Ladder_All_Maps_Turn_1_(75169).bz2	ladder_test_era	claudio7’s game	
+1.18/2026/12/01	2p__Hellhole_Turn_35_(75111).bz2	ladder_test_era	claudio7’s game	
+1.18/2026/12/01	Ladder_All_Maps_Turn_1_(75110).bz2	ladder_test_era	claudio7’s game	
+1.18/2026/12/01	4p__Isars_Cross_Turn_16_(74846).bz2	ladder_era	claudio7’s game	

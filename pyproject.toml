@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wesnothstats"
+version = "2.0.0"
+description = "Download, filter and decide Battle for Wesnoth replays for matchup statistics."
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.0",
+    "pyarrow>=15",
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+wstats = "wesnothstats.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "C4", "SIM", "RUF"]
+ignore = [
+    "PLR2004",  # magic values are clearer than named constants for regex indexes
+    "PLR0913",  # some orchestration functions legitimately take many knobs
+    "E501",     # line length is advisory here
+    "B905",     # explicit zip(strict=) is used where it matters
+    "RUF001",   # §, —, – in prose and chart titles are intentional
+    "RUF002",
+    "RUF003",
+    "UP031",    # a couple of legacy %-format regexes read fine
+]
+
+[tool.setuptools]
+packages = ["wesnothstats"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
